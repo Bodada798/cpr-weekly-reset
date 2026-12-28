@@ -1,0 +1,45 @@
+{
+  "manifestVersion": 2,
+  "name": "weekly-reset",
+  "displayName": "全员周额度重置",
+  "publisher": "community",
+  "version": "1.0.2",
+  "description": "将所有 Client Key 的周额度起点统一到同一时刻，保留历史。",
+  "license": "MIT",
+  "author": "CPR community contributors",
+  "engines": {
+    "codex-proxy-rs": ">=3.70.0, <4.0.0"
+  },
+  "main": "bin/plugin",
+  "runtime": "trustedProcess",
+  "contributes": {
+    "management": {
+      "version": 2
+    },
+    "maintenance": {}
+  },
+  "configurationSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "secretFields": [],
+  "resources": {
+    "web/index.html": "text/html",
+    "web/app.js": "text/javascript",
+    "web/app.css": "text/css"
+  },
+  "state": [
+    {
+      "namespace": "reset",
+      "schemaVersion": 1,
+      "schema": {
+        "type": "object"
+      },
+      "maximumRecords": 4,
+      "maximumBytes": 1048576,
+      "maximumValueBytes": 262144,
+      "migratesFrom": []
+    }
+  ]
+}

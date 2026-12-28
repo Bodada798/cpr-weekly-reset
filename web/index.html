@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>全员周额度重置</title><link rel="stylesheet" href="./app.css"><script defer src="./app.js"></script></head>
+<body><main>
+<header><h1>全员周额度重置</h1><button id="refresh">刷新状态</button></header>
+<section><div class="scope"><svg aria-hidden="true" viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15l3 3 5-5"/></svg><span>全部用户密钥</span><strong id="count">—</strong></div>
+<p>确认后开始执行。所有密钥的本周已用额度归零，从同一时刻重新计算 7 天。重置后完成的请求正常计费。</p>
+<div class="keep">保留累计使用量、历史明细、日用量和各项额度上限。</div>
+<footer><span>包含已停用和不限额的密钥，不改变其状态。</span><button id="reset" disabled>全员重置</button></footer>
+<div id="approval" hidden><p id="warning"></p><button id="cancel">取消</button> <button id="apply">确认重置周额度</button></div></section>
+<div role="status" id="msg"></div>
+<header><h2>最近一次操作</h2><span>北京时间</span></header>
+<section id="result">正在读取…</section>
+</main></body></html>
